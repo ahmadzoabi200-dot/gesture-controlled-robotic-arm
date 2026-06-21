@@ -1,6 +1,6 @@
 # Gesture-Controlled Robotic Hand
 
-> Final engineering project — *פרויקט גמר, תכן הנדסי: זרוע רובוטית*
+> Final engineering project 
 > A wearable glove drives a servo-actuated robotic hand in real time: bend a finger, and the matching finger on the robotic hand bends with it.
 
 ![The complete build: robotic hand on its stand (left) and the sensor glove (right)](docs/images/build-overview.jpg)
