@@ -151,4 +151,4 @@ It connects to the server and streams the four flex-sensor voltages. Bending a f
 ## Author
 
 **Ahmad Zoabi** — solo engineering final project, Braude College of Engineering.
-Supervisor: Alejandro Golichov.
+
